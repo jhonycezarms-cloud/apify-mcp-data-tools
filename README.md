@@ -1,4 +1,5 @@
 # Apify MCP Data Tools — Lightweight JSON APIs for AI Agents
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/jhonycezarms-cloud/apify-mcp-data-tools)
 
 A curated suite of **5 fast, HTTP-first MCP-ready data tools** hosted on the [Apify Store](https://apify.com/teeming_jcc).
 
