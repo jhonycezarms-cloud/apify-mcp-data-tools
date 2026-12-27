@@ -1,0 +1,20 @@
+{
+  "name": "apify-mcp-data-tools",
+  "version": "1.0.0",
+  "description": "Lightweight MCP server exposing 5 HTTP-first Apify Store data tools: SAM.gov federal contracts, Y Combinator startups & founders, Brazil PNCP public tenders, multi-board ATS remote tech jobs, and Google/Bing News RSS.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "apify-mcp-data-tools": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "license": "MIT"
+}
